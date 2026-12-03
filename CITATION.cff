@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the Zenodo record."
+title: "Kuşadası (Ephesus) Cruise Port Ship Calls in 2027: A Schedule Dataset and Crowd-Timing Analysis for Visitors to Ephesus"
+type: dataset
+authors:
+  - family-names: Chegini
+    given-names: Hussain
+    affiliation: "MTurkiye Travel, Kuşadası, Türkiye"
+version: "1.0"
+date-released: "2026-11-26"
+doi: 10.5281/zenodo.24570033
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.24570033"
+keywords:
+  - Ephesus
+  - Kuşadası
+  - cruise tourism
+  - shore excursions
+  - Türkiye
+  - visitor management
